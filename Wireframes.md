@@ -1,1 +1,1 @@
-![Home page](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/WireFrame-Home.pdf)
+The list of the project wireframes:
