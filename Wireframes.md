@@ -13,3 +13,13 @@
 ### Events List:
 
 ![Event list](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/eventsList.png)
+
+### Event card:
+
+![event card](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/eventCompulsoryRegistration.png)
+![event card mobile](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/eventMobileCompulsoryRegistration_.png)
+
+### Filter:
+
+![filter](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/filter.png)
+![filter mobile](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/filter(phone).png)
