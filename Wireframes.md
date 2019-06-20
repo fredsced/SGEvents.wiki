@@ -9,3 +9,7 @@
 
 ![creation of event](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/creationOfEvent.png)
 ![creation of event mobile](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/creationOfEvent(phone).png)
+
+### Events List:
+
+![Event list](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/wireframes/eventsList.png)
