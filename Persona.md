@@ -1,0 +1,4 @@
+# The list of persona
+
+### Geoffrey :
+![persona geoffrey](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/persona/Persona_Geoffrey.png)
