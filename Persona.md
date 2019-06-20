@@ -5,3 +5,6 @@
 
 ### Frédérique : 
 ![Persona : Frédérique](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/persona/Personna_Frederique.png)
+
+### Amel : 
+![](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/persona/Persona_Amel.PNG)
