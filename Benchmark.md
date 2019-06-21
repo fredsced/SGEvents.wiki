@@ -6,9 +6,7 @@ What we like :
 * Event can be liked and shared
 
 ### Homepage
-![Homepage](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/benchmark/Benchmark_Evenbrite_p1.PNG)
-
-![Homepage](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/benchmark/Benchmark_Evenbrite_p2.PNG)
+![Eventbrite homepage](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/benchmark/Benchmark_Evenbrite_Homepage.PNG)
 
 ### Event card
 ![Event card ](https://github.com/fredsced/SGEvents/blob/master/SGEvents-ressources/benchmark/Benchmark_Evenbrite_event_card.PNG)
